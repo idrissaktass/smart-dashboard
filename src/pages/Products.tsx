@@ -1,7 +1,7 @@
 import { Card, CardContent } from "../components/ui/card";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, LineChart, Line } from "recharts";
 import { Badge } from "../components/ui/badge";
-import { Package, TrendingUp, AlertTriangle, MoreHorizontal, Plus, Filter, DollarSign, ShoppingCart, BarChart3, PieChart, Target, Zap, ArrowUpRight, ArrowDownRight } from "lucide-react";
+import { Package, TrendingUp, AlertTriangle, MoreHorizontal, Plus, Filter, DollarSign, BarChart3, Target, ArrowUpRight } from "lucide-react";
 import { Button } from "../components/ui/button";
 
 const products = [
@@ -70,7 +70,7 @@ export default function Products() {
 
       {/* Hero & Best Seller Section */}
       <div className="grid gap-6 grid-cols-1 lg:grid-cols-3">
-        <Card className="lg:col-span-2 border-none shadow-sm bg-gradient-to-br from-slate-900 to-slate-800 rounded-[2.5rem] p-8 relative overflow-hidden group hover:shadow-lg transition-all duration-300">
+        <Card className="lg:col-span-2 border-none shadow-sm bg-linear-to-br from-slate-900 to-slate-800 rounded-[2.5rem] p-8 relative overflow-hidden group hover:shadow-lg transition-all duration-300">
           <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-500 rounded-full blur-3xl opacity-10" />
           <div className="relative z-10 space-y-6">
             <div className="flex items-start justify-between">
@@ -109,7 +109,6 @@ export default function Products() {
         </Card>
       </div>
 
-      {/* Entegre Edilen Grafikler */}
       <div className="grid gap-6 grid-cols-1 lg:grid-cols-2">
         <Card className="border-none shadow-sm bg-white rounded-[2.5rem] p-8">
           <h4 className="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
@@ -162,7 +161,7 @@ export default function Products() {
             <Card key={i} className="border-none shadow-sm hover:shadow-md transition-all bg-white border border-slate-50 overflow-hidden">
               <CardContent className="p-6">
                 <div className="flex items-center gap-6">
-                  <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center flex-shrink-0"><Package className="w-8 h-8 text-slate-400" /></div>
+                  <div className="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center shrink-0"><Package className="w-8 h-8 text-slate-400" /></div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-3 mb-1">
                       <h4 className="font-bold text-slate-900">{p.name}</h4>

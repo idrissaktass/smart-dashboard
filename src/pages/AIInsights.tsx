@@ -1,4 +1,4 @@
-import { Activity, BrainCircuit, Users, TrendingUp, Target, AlertTriangle, BarChart3, PieChart, Zap, ArrowUpRight, ArrowDownRight, DollarSign, ShoppingCart, Globe, Clock } from "lucide-react";
+import { BrainCircuit, TrendingUp, Target, BarChart3, PieChart, Zap, ArrowUpRight, DollarSign } from "lucide-react";
 import { Card, CardContent } from "../components/ui/card";
 import { RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, Radar, AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
 import { Badge } from "../components/ui/badge";
@@ -26,7 +26,7 @@ export default function AIInsights() {
   return (
     <div className="space-y-8 animate-in fade-in duration-700">
       {/* Header Section */}
-      <div className="p-10 rounded-[2.5rem] bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-2xl relative overflow-hidden">
+      <div className="p-10 rounded-[2.5rem] bg-linear-to-r from-indigo-600 to-purple-600 text-white shadow-2xl relative overflow-hidden">
         <div className="absolute top-0 right-0 w-96 h-96 bg-white opacity-5 rounded-full blur-3xl" />
         <div className="relative z-10">
           <h2 className="text-4xl font-black mb-2">AI Predictive Analytics Platform</h2>
@@ -138,7 +138,7 @@ export default function AIInsights() {
 
       {/* Highlights & Optimization Cards */}
       <div className="grid gap-6 grid-cols-1 lg:grid-cols-3">
-        <Card className="lg:col-span-2 border-none shadow-sm bg-gradient-to-br from-slate-900 to-slate-800 rounded-[2.5rem] p-8 relative overflow-hidden group hover:shadow-lg transition-all duration-300">
+        <Card className="lg:col-span-2 border-none shadow-sm bg-linear-to-br from-slate-900 to-slate-800 rounded-[2.5rem] p-8 relative overflow-hidden group hover:shadow-lg transition-all duration-300">
           <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-500 rounded-full blur-3xl opacity-10 group-hover:opacity-20 transition-all duration-300" />
           <div className="relative z-10 space-y-6">
             <div className="flex items-start justify-between">
@@ -174,7 +174,7 @@ export default function AIInsights() {
                 <span>92.3%</span>
               </div>
               <div className="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
-                <div className="h-full bg-gradient-to-r from-indigo-600 to-indigo-400 w-[92.3%]" />
+                <div className="h-full bg-linear-to-r from-indigo-600 to-indigo-400 w-[92.3%]" />
               </div>
             </div>
             <p className="text-slate-500 text-xs font-medium leading-relaxed mt-6 pb-4 border-t border-slate-100 pt-4">

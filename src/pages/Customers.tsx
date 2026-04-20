@@ -3,7 +3,7 @@ import { PieChart, Pie, Cell, BarChart, Bar, XAxis, YAxis, CartesianGrid, Toolti
 import { Badge } from "../components/ui/badge";
 import { Avatar, AvatarFallback } from "../components/ui/avatar";
 import { Button } from "../components/ui/button";
-import { Mail, Phone, Calendar, ShoppingBag, DollarSign, MoreHorizontal, UserPlus, Users, TrendingUp, Target, BarChart3, Zap, ArrowUpRight, ArrowDownRight, Globe } from "lucide-react";
+import { Mail, DollarSign, MoreHorizontal, UserPlus, Users, TrendingUp, Target, Zap, ArrowUpRight, Globe } from "lucide-react";
 
 const customers = [
   {

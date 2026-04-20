@@ -2,7 +2,6 @@ import { SidebarProvider, SidebarTrigger } from "./ui/sidebar"
 import { AppSidebar } from "./AppSidebar"
 import { Bell, Search } from "lucide-react"
 import { Button } from "./ui/button"
-import { Input } from "./ui/input"
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
   return (

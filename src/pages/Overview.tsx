@@ -35,7 +35,7 @@ export default function Overview() {
           { label: "Active Customers", val: "3,847", change: "+8.3%", icon: Users, color: "text-purple-600", bg: "bg-purple-50" },
           { label: "Conversion Rate", val: "3.42%", change: "+0.8%", icon: Activity, color: "text-amber-600", bg: "bg-amber-50" },
         ].map((m, i) => (
-          <Card key={i} className="border-none shadow-sm bg-white rounded-[2rem] overflow-hidden group hover:shadow-md transition-all duration-300 cursor-pointer">
+          <Card key={i} className="border-none shadow-sm bg-white rounded-4xl overflow-hidden group hover:shadow-md transition-all duration-300 cursor-pointer">
             <CardContent className="p-7">
               <div className="flex justify-between items-start mb-4">
                 <div className={`p-3 rounded-2xl ${m.bg} ${m.color}`}>
@@ -55,7 +55,7 @@ export default function Overview() {
 
       {/* Main Alert and Market Insights */}
       <div className="grid gap-6 grid-cols-1 lg:grid-cols-3">
-        <Card className="lg:col-span-2 border-none shadow-sm bg-gradient-to-br from-slate-900 to-slate-800 rounded-[2.5rem] p-8 relative overflow-hidden group hover:shadow-lg transition-all duration-300">
+        <Card className="lg:col-span-2 border-none shadow-sm bg-linear-to-br from-slate-900 to-slate-800 rounded-[2.5rem] p-8 relative overflow-hidden group hover:shadow-lg transition-all duration-300">
           <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-500 rounded-full blur-3xl opacity-10 group-hover:opacity-20 transition-all duration-300" />
           <div className="relative z-10 space-y-6">
             <div className="flex items-start justify-between">
@@ -67,7 +67,7 @@ export default function Overview() {
             </div>
             <p className="text-slate-300 max-w-md font-medium text-sm">AI analysis suggests that 4 major SKUs will be out of stock within 5 days based on current sales velocity.</p>
             <div className="flex gap-3">
-              <Button className="bg-white text-slate-900 hover:bg-slate-100 rounded-2xl px-6 h-11 font-semibold shadow-lg">Automate Reorder</Button>
+              <Button className="bg-white text-slate-300 hover:bg-slate-100 rounded-2xl px-6 h-11 font-semibold shadow-lg">Automate Reorder</Button>
               <Button variant="outline" className="text-white border-slate-600 hover:bg-slate-800 rounded-2xl px-6 h-11 font-semibold">View Details</Button>
             </div>
           </div>
@@ -85,7 +85,7 @@ export default function Overview() {
                 <span>64.8%</span>
               </div>
               <div className="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
-                <div className="h-full bg-gradient-to-r from-indigo-600 to-indigo-400 w-[64.8%]" />
+                <div className="h-full bg-linear-to-r from-indigo-600 to-indigo-400 w-[64.8%]" />
               </div>
             </div>
             <p className="text-slate-500 text-xs font-medium leading-relaxed mt-6 pb-4 border-t border-slate-100 pt-4">

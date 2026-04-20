@@ -1,10 +1,9 @@
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "../components/ui/card";
+import { Card, CardContent } from "../components/ui/card";
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from "recharts";
 import { Badge } from "../components/ui/badge";
 import { 
-  TrendingUp, TrendingDown, Globe, Users, ShoppingCart, 
-  DollarSign, Activity, ArrowUpRight, BarChart3, PieChart as PieIcon, 
-  Target, Zap 
+  TrendingUp, Globe, Users, ShoppingCart, 
+  DollarSign, Activity, ArrowUpRight, BarChart3, PieChart as PieIcon, Zap 
 } from "lucide-react";
 
 // Mock Data

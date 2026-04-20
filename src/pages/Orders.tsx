@@ -2,7 +2,7 @@ import { Card, CardContent } from "../components/ui/card";
 import { ScatterChart, Scatter, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, LineChart, Line } from "recharts";
 import { Badge } from "../components/ui/badge";
 import { Avatar, AvatarFallback } from "../components/ui/avatar";
-import { CreditCard, Truck, Clock, CheckCircle2, Eye, Download, Filter, DollarSign, ShoppingCart, BarChart3, PieChart, Target, Zap, ArrowUpRight, ArrowDownRight, TrendingUp, Users } from "lucide-react";
+import { Filter, DollarSign, ShoppingCart, BarChart3, PieChart, Target, ArrowUpRight, TrendingUp } from "lucide-react";
 import { Button } from "../components/ui/button";
 
 const orders = [
@@ -117,7 +117,7 @@ export default function Orders() {
                 <span>64.8%</span>
               </div>
               <div className="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
-                <div className="h-full bg-gradient-to-r from-indigo-600 to-indigo-400 w-[64.8%]" />
+                <div className="h-full bg-linear-to-r from-indigo-600 to-indigo-400 w-[64.8%]" />
               </div>
             </div>
             <p className="text-slate-500 text-xs font-medium leading-relaxed mt-6 pb-4 border-t border-slate-100 pt-4">
